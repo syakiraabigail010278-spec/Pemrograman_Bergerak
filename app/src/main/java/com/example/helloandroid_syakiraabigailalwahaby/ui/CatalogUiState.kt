@@ -7,6 +7,8 @@ data class CatalogUiState(
     val query: String = "",
     val selectedCategory: String = "All",
     val selectedItem: CatalogItem? = null,
+    val isDarkMode: Boolean = false,
+    val isSortAscending: Boolean = true,
     val isLoading: Boolean = false,
     val errorMessage: String? = null
 ) {
